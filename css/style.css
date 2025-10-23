@@ -1,0 +1,96 @@
+body {
+    text-align: center;
+    justify-content: center;
+}
+
+h5 {
+    margin-top: auto;
+}
+
+.container {
+    margin: auto;
+    padding-bottom: 20px;
+    min-width: 500px;
+    max-width: 800px;
+    border-radius: 10px;
+    align-content: center;
+    border: 3px solid black;
+}
+
+#forgot-password, #forgot-password:visited {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    margin-left: 140px;
+    font-size: medium;
+    font-size: 14px;
+    text-decoration: none;
+    color: #3c3939d1;
+    font-family: "Inter", sans-serif;
+}
+
+#welcome {
+    margin-top: 4px;
+    font-size: large;
+    font-weight: 350;
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+input {
+    margin: 10px;
+    padding: 5px;
+    width: 250px;
+    height: 20px;
+    border-width: 2px;
+    border-radius: 10px;
+    font-family: "Inter", sans-serif;
+}
+
+button {
+    margin-top: 20px;
+    width: 150px;
+    height: 30px;
+    border-width: 1px;
+    border-radius: 10px;
+    text-align: center;
+    background-color: #fff;
+    font-family: "Inter", sans-serif;
+}
+
+button:hover {
+    background-color: rgba(65, 65, 67, 0.168);
+}
+
+hr {
+    width: 400px;
+    border-color: rgb(224, 222, 227);
+}
+
+.cute-divider-dotted {
+    border: none;
+    border-top: 3px solid #5b5d5b3f;
+    border-radius: 5px;
+    width: 50%;
+    margin: 20px auto;
+}
+
+#sign-up, #sign-up:visited {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #3c3939d1;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+}
+
+#fullname-field {
+    width:fit-content;
+    margin-left: 100px;
+    text-align: left;
+    border: 3px solid black;
+}
+
+#fullname-label {
+    margin-top: 6px;
+    margin-left: 13px;
+    margin-bottom: 0;
+}
