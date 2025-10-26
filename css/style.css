@@ -9,9 +9,9 @@ h5 {
 
 .container {
     margin: auto;
-    padding-bottom: 20px;
     min-width: 500px;
     max-width: 800px;
+    padding-bottom: 20px;
     border-radius: 10px;
     align-content: center;
     border: 3px solid black;
@@ -66,7 +66,7 @@ hr {
     border-color: rgb(224, 222, 227);
 }
 
-.cute-divider-dotted {
+.cute-divider {
     border: none;
     border-top: 3px solid #5b5d5b3f;
     border-radius: 5px;
@@ -86,11 +86,33 @@ hr {
     width:fit-content;
     margin-left: 100px;
     text-align: left;
-    border: 3px solid black;
+    border: 3px solid red;
 }
 
 #fullname-label {
     margin-top: 6px;
     margin-left: 13px;
     margin-bottom: 0;
+}
+
+#birthday-field {
+    padding: 10px;
+    margin-top: 15px;
+    width: fit-content;
+    margin-left: 100px;
+    text-align: left;
+    border: 3px solid pink;
+}
+
+#birthday-label {
+    margin-top: 6px;
+    margin-left: 25px;
+    margin-bottom: 10px;
+}
+
+select {
+    width: 100px;
+    padding: 4px;
+    border-radius: 10px;
+    border: 2px solid purple;
 }
