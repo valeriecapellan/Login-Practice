@@ -86,7 +86,7 @@ hr {
     width:fit-content;
     margin-left: 100px;
     text-align: left;
-    border: 3px solid red;
+    border: 3px solid black;
 }
 
 #fullname-label {
@@ -96,23 +96,23 @@ hr {
 }
 
 #birthday-field {
-    padding: 10px;
-    margin-top: 15px;
-    width: fit-content;
-    margin-left: 100px;
     text-align: left;
-    border: 3px solid pink;
+    margin-top: 10px;
+    width: fit-content;
+    margin-left: 135px;
+    border: 3px solid rgb(226, 29, 147);
 }
 
 #birthday-label {
     margin-top: 6px;
-    margin-left: 25px;
-    margin-bottom: 10px;
+    margin-left: 20px;
+    margin-bottom: 0;
 }
 
 select {
-    width: 100px;
-    padding: 4px;
+    width: 144px;
+    height: 30px;
+    margin: 10px;
     border-radius: 10px;
-    border: 2px solid purple;
+    border-width: 2px;
 }
