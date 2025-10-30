@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <title>Sign Up</title>
   </head>
   <body>
@@ -12,14 +13,14 @@
         <h3>Create your account</h3>
         <div id="fullname-field">
           <span id="fullname-wrapper">
-            <div id="fullname-label">Full name</div>
+            <div class="label">Full name</div>
             <input type="text" id="firstName" placeholder="First name" />
             <input type="text" id="lastName" placeholder="Last name" />
           </span>
         </div>
         <div id="birthday-field">
           <span id="birthday-wrapper">
-            <div id="birthday-label">Birthday</div>
+            <div class="label">Birthday</div>
             <select aria-label="Month" name="birthday-month" id="month-select">
               <option value="1">January</option>
               <option value="2">Febraury</option>
@@ -69,6 +70,21 @@
             </select>
             <select aria-label="Year" name="birthday-year" id="year-select"></select>
           </span>
+        </div>
+        <div id="user-info-field">
+            <span id="user-info-field">
+                <input type="email" id="user-email" placeholder="Email"> <br>
+                <input type="password" id="user-password" placeholder="Password">
+            </span>
+        </div>
+        <div>
+            <button id="create-acc-btn">Create account</button>
+        </div>
+        <div>
+            <hr class="divider">
+        </div>
+        <div>
+            <a href="../html/index.html" class="anchor-text">Login</a>
         </div>
       </form>
     </div>
